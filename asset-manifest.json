@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/plantillas-whatsapp/static/css/main.e6c13ad2.css",
+    "main.js": "/plantillas-whatsapp/static/js/main.1d9ce810.js",
+    "static/js/453.886f77aa.chunk.js": "/plantillas-whatsapp/static/js/453.886f77aa.chunk.js",
+    "index.html": "/plantillas-whatsapp/index.html",
+    "main.e6c13ad2.css.map": "/plantillas-whatsapp/static/css/main.e6c13ad2.css.map",
+    "main.1d9ce810.js.map": "/plantillas-whatsapp/static/js/main.1d9ce810.js.map",
+    "453.886f77aa.chunk.js.map": "/plantillas-whatsapp/static/js/453.886f77aa.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.1d9ce810.js"
+  ]
+}
